@@ -1,0 +1,46 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+credentials.json
+
+# Raw datasets
+data/
+datasets/
+raw_data/
+*.parquet
+*.delta
+*.pkl
+*.joblib
+
+# Large archives
+*.zip
+*.tar
+*.gz
+
+# Experimental outputs
+outputs/
+checkpoints/
+logs/
+
+# Temporary files
+*.tmp
+~$*
+Thumbs.db
+.DS_Store

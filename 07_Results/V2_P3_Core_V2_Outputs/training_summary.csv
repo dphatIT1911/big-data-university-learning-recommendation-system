@@ -1,0 +1,5 @@
+task,model,config,queries,rows
+novel,CoreV1,V1,59656,10931555
+novel,CoreV2,V2_63,59656,10931555
+all,CoreV1,V1,68252,15296640
+all,CoreV2,V2_63,68252,15296640

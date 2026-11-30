@@ -1,0 +1,12 @@
+{
+  "dataset": "oulad",
+  "protocol": "C",
+  "tasks": [
+    "novel",
+    "all"
+  ],
+  "seed": 42,
+  "seconds": 1014.7606317996979,
+  "features": 24,
+  "validation_only": true
+}

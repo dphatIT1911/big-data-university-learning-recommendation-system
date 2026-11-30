@@ -1,0 +1,13 @@
+task,stage,model,objective
+novel,screen,CoreLite,0.44799971597042604
+novel,screen,Temporal,0.4488725341945438
+novel,screen,Metadata,0.459408521885394
+novel,screen,TemporalMetadata,0.4630395112165502
+novel,confirm,CoreLite,0.44666390348935564
+novel,confirm,TemporalMetadata,0.4631110937979561
+all,screen,CoreLite,0.6036148554175428
+all,screen,Temporal,0.608058108732677
+all,screen,Metadata,0.6120564184682235
+all,screen,TemporalMetadata,0.6129441464509905
+all,confirm,CoreLite,0.6100651040065723
+all,confirm,TemporalMetadata,0.6172449737958831

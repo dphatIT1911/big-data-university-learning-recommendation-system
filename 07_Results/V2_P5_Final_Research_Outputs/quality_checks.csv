@@ -1,0 +1,74 @@
+check,passed
+development history valid,True
+train before validation,True
+unique daily keys,True
+raw resource keys unique,True
+mapping matches P1.2,True
+historical items mapped,True
+frozen novel,True
+frozen all,True
+novel CoreV1 feature order,True
+novel CoreV2 feature order,True
+novel CoreLite feature order,True
+novel TemporalMetadata feature order,True
+all CoreV1 feature order,True
+all CoreV2 feature order,True
+all CoreLite feature order,True
+all TemporalMetadata feature order,True
+sealed history equals development Train+Validation,True
+test labels strictly after history,True
+test labels valid,True
+frozen hash novel CoreV1,True
+frozen hash novel CoreV2,True
+frozen hash novel CoreLite,True
+frozen hash novel TemporalMetadata,True
+novel/0 fixed cohort and denominators,True
+novel/1 fixed cohort and denominators,True
+novel/2 fixed cohort and denominators,True
+novel/3 fixed cohort and denominators,True
+novel/4 fixed cohort and denominators,True
+novel/5 fixed cohort and denominators,True
+novel/6 fixed cohort and denominators,True
+novel/7 fixed cohort and denominators,True
+novel/8 fixed cohort and denominators,True
+novel/9 fixed cohort and denominators,True
+novel/10 fixed cohort and denominators,True
+novel/11 fixed cohort and denominators,True
+novel/12 fixed cohort and denominators,True
+novel/13 fixed cohort and denominators,True
+novel/14 fixed cohort and denominators,True
+novel/15 fixed cohort and denominators,True
+novel/16 fixed cohort and denominators,True
+novel/17 fixed cohort and denominators,True
+novel/18 fixed cohort and denominators,True
+novel/19 fixed cohort and denominators,True
+novel/20 fixed cohort and denominators,True
+novel/21 fixed cohort and denominators,True
+frozen hash all CoreV1,True
+frozen hash all CoreV2,True
+frozen hash all CoreLite,True
+frozen hash all TemporalMetadata,True
+all/0 fixed cohort and denominators,True
+all/1 fixed cohort and denominators,True
+all/2 fixed cohort and denominators,True
+all/3 fixed cohort and denominators,True
+all/4 fixed cohort and denominators,True
+all/5 fixed cohort and denominators,True
+all/6 fixed cohort and denominators,True
+all/7 fixed cohort and denominators,True
+all/8 fixed cohort and denominators,True
+all/9 fixed cohort and denominators,True
+all/10 fixed cohort and denominators,True
+all/11 fixed cohort and denominators,True
+all/12 fixed cohort and denominators,True
+all/13 fixed cohort and denominators,True
+all/14 fixed cohort and denominators,True
+all/15 fixed cohort and denominators,True
+all/16 fixed cohort and denominators,True
+all/17 fixed cohort and denominators,True
+all/18 fixed cohort and denominators,True
+all/19 fixed cohort and denominators,True
+all/20 fixed cohort and denominators,True
+all/21 fixed cohort and denominators,True
+all 14 models on every evaluation query,True
+metrics finite in unit interval,True
