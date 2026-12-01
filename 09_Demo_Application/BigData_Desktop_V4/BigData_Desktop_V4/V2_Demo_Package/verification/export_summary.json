@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "source_notebook_sha256": "8596df733785004617896faef69a56db77a7381142f8c7ac10a6c0fa946aa3f2",
+  "reference_rows": 515690,
+  "verified_rows": 515690,
+  "all_case_queries": 36835,
+  "live_case_queries": 460,
+  "top_k": 20,
+  "tolerance": 1e-07,
+  "lambda_rank_refit": false,
+  "collaborative_features_recomputed": true,
+  "prediction_scope": "all eligible P5 queries, all 14 models",
+  "live_feature_scope": "selected extreme and random cases only",
+  "rows_written": {
+    "ground_truth.parquet": 864846,
+    "predictions.parquet": 10313688,
+    "candidate_features_novel.parquet": 47580,
+    "candidate_features_all.parquet": 55091
+  },
+  "notes": "Parity checks metrics, not original item order (P5 did not save rankings). Scores are ranking scores, not probabilities."
+}

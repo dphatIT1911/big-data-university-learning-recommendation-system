@@ -1,0 +1,11 @@
+BIGDATA DESKTOP V4
+1. Giải nén toàn bộ ZIP vào một thư mục có quyền ghi. Không mở file từ bên trong ZIP.
+2. Nhấp đúp MO_DEMO.pyw (cần Python Windows có Tkinter; khuyến nghị Python 3.11/3.12 64-bit).
+3. Nếu thiếu thư viện, chọn Yes để cài vào .venv riêng (Internet cần ở lần cài đầu).
+4. Chọn giao thức, model, Top-K, trường hợp và sinh viên. Nhấn Chạy dự đoán.
+5. Tab Kiểm chứng hiển thị SHA-256, số đặc trưng, sai lệch P5 và đối chiếu Top-20 P5.2.
+6. Đóng cửa sổ để tắt. Nếu lỗi, gửi demo.log. Không dùng PowerShell, CMD hay server.
+
+Nguồn: V2_Demo_Package.zip nguyên bản. Dữ liệu Parquet và model .txt được giữ nguyên.
+LightGBM Booster.predict tính điểm trực tiếp trên đặc trưng đã xử lý; baseline sử dụng điểm đặc trưng đã tính sẵn. Ground Truth chỉ dùng để kiểm chứng. Sắp xếp tốt/xấu dựa trên kết quả P5 đã biết trong phạm vi 460 ngữ cảnh live, không phải toàn bộ test. Điểm model không phải xác suất. Không huấn luyện lại hoặc tái tạo feature từ OULAD gốc trong app.
+Kiểm thử tại môi trường Linux: cú pháp Python, SHA-256 và feature order cả 8 model, inference TemporalMetadata trên 2 ngữ cảnh thật, 3 metrics@10 khớp P5. Chưa kiểm thử Windows, cài thư viện lần đầu và giao diện end-to-end. Chưa có EXE.

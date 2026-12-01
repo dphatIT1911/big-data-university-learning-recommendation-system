@@ -1,0 +1,16 @@
+{
+  "dataset": "oulad",
+  "protocol": "C",
+  "sealed_test": true,
+  "selection_on_test": false,
+  "seconds": 4936.486132621765,
+  "peak_ram_gib": 13.24530029296875,
+  "primary_K": {
+    "novel": 10,
+    "all": 20
+  },
+  "seed": 42,
+  "models": 14,
+  "metadata_assumption": "static activity type known for historical resources",
+  "schedule_used": false
+}

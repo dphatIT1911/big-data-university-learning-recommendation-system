@@ -1,0 +1,12 @@
+check,passed
+development history valid,True
+train before validation,True
+unique daily keys,True
+raw resource keys unique,True
+mapping matches P1.2,True
+historical items mapped,True
+frozen novel,True
+frozen all,True
+sealed history equals development,True
+test labels strictly after history,True
+test labels valid,True
